@@ -1,0 +1,24 @@
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense Tracker.vbproj.AssemblyReference.cache
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense_Tracker.Sign_in.resources
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense_Tracker.Resources.resources
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense Tracker.vbproj.GenerateResource.cache
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense Tracker.vbproj.CoreCompileInputs.cache
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\Expense Tracker.exe.config
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\Expense Tracker.exe
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\Expense Tracker.pdb
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\Expense Tracker.xml
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\MySql.Data.dll
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\System.Memory.dll
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\System.Numerics.Vectors.dll
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\System.Buffers.dll
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\bin\Debug\MySql.Data.xml
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense .AFB1FCC9.Up2Date
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense Tracker.exe
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense Tracker.xml
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense Tracker.pdb
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense_Tracker.UserDashboard.resources
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense_Tracker.Sign_up.resources
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense_Tracker.CategoriesPage.resources
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense_Tracker.Transactions.resources
+D:\Vin vin files\Personal Projects\Programs\DesktopApp\Expense Tracker\obj\Debug\Expense_Tracker.UserAcc.resources
